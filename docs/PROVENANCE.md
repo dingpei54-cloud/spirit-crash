@@ -1,4 +1,4 @@
-#Spirit Crash — project description and provenance
+# Spirit Crash — project description and provenance
 
 This record documents the project and the materials in this source package. It is not a claim of eligibility under an admissions policy or a substitute for the applicant's own submission disclosure.
 
