@@ -1,6 +1,6 @@
 # TouchDesigner: sudden movement
 
-Optional companion script. The web game does not import this code, request camera access, or send pose data. The TouchDesigner script reads only pose landmark channels from its input CHOP; it does not read video frames or make network requests.
+Optional reference script, separate from the motion-detection setup built by the project team. The team's TouchDesigner project is not distributed here. The web game does not import this code, request camera access, or send pose data. This script reads only pose landmark channels from its input CHOP; it does not read video frames or make network requests.
 
 1. In TouchDesigner, add a **Script CHOP** and connect the `normalized_data` output of a compatible MediaPipe pose-tracking component to input 0.
 2. Open the Script CHOP's **Callbacks DAT** and paste the contents of [`sudden_motion_callbacks.py`](sudden_motion_callbacks.py).
