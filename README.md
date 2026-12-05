@@ -1,6 +1,6 @@
 # Spirit Crash
 
-Spirit Crash turns the outcome of a three-reel machine into a change in sound. When the reels stop, the result selects a browser audio loop or sends a MIDI cue to Ableton Live. Credits are virtual, with no real-money payments or redemption.
+Spirit Crash is an interactive music project built around a virtual slot machine. When the reels stop, the result selects a browser audio loop or sends a MIDI cue to Ableton Live. Credits are virtual, with no real-money payments or redemption.
 
 [Play Spirit Crash](https://play.spiritcrash.art/) · [Audio files](docs/AUDIO.md) · [MIDI setup](docs/MIDI.md) · [Credits](docs/PROVENANCE.md)
 
