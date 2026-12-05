@@ -1,14 +1,10 @@
 # Spirit Crash
 
-An interactive music artwork that uses a three-reel game to select musical material. Each settled result selects a prepared audio loop or sends a MIDI cue to Ableton Live. Credits are virtual; there are no deposits, cash prizes, or payments.
+Spirit Crash turns the outcome of a three-reel machine into a change in sound. When the reels stop, the result selects a browser audio loop or sends a MIDI cue to Ableton Live. Credits are virtual, with no real-money payments or redemption.
 
-[Authorship and provenance](docs/PROVENANCE.md) · [MIDI mapping](docs/MIDI.md) · [Audio and credits](docs/AUDIO.md) · [Publication checklist](docs/PUBLISHING.md)
+[Play Spirit Crash](https://play.spiritcrash.art/) · [Audio files](docs/AUDIO.md) · [MIDI setup](docs/MIDI.md) · [Credits](docs/PROVENANCE.md)
 
-## Reviewer notes
-
-The applicant directed the work and developed the Ableton Live music project. The applicant and project team built a separate TouchDesigner motion-detection setup, which is not included here. OpenAI Codex generated and revised substantial portions of the web application under the applicant's direction. The repository generates demonstration tracks so its behavior can be reproduced without the applicant's production audio or Ableton project. See the [provenance record](docs/PROVENANCE.md) for the division of work, credits, and verification limits.
-
-## Run locally
+## Quick start
 
 Use Node.js 24 LTS and pnpm 11.25.0.
 
@@ -17,9 +13,10 @@ pnpm install --frozen-lockfile
 pnpm dev
 ```
 
-Open the address printed by Vite. The current edition is at `/`. Choose **Start the Machine**, then **Pull Chance** to hear a result select a track. The September 16 archive is at `/archive/v25/` on the same host. If the browser blocks audible autoplay, click **Enable Menu Sound** or **Start the Machine**.
+Open the local URL printed by Vite, choose **Start the Machine**, and press **Pull Chance**. The local build generates demo sounds automatically; the live project's soundtrack is not bundled. If autoplay is blocked, click **Enable Menu Sound**.
 
-The v25 archive does not play background music in the browser. It keeps the older gear and motor sounds and expects Ableton to play scene music when connected via MIDI. Virtual credits and rankings are separate between editions and persist only in the current browser.
+- **Current version (`/`):** Browser music by default, with an optional Ableton MIDI mode.
+- **[v25 archive](archive/v25/README.md) (`/archive/v25/`):** The earlier MIDI-first version. It plays mechanical reel effects in the browser and leaves the music to Ableton. It has a separate local leaderboard.
 
 ## Build and test
 
@@ -29,20 +26,18 @@ pnpm build
 pnpm preview
 ```
 
-`pnpm build` writes both editions to `dist/`, checks TypeScript, and verifies that the relative page and asset URLs resolve. Serve `dist/` with a static server. Don't open the HTML as a file: audio fetching and Web MIDI depend on the browser environment. Use localhost or HTTPS for MIDI. No backend, API key, or Sites account is required.
+`pnpm build` checks TypeScript and writes both versions to `dist/`. See [Build and deployment](docs/PUBLISHING.md) for static hosting. Use localhost or HTTPS for MIDI. No backend or API key is required.
 
 ## Project layout
 
-| Path                          | Purpose                                                                                |
-| ----------------------------- | -------------------------------------------------------------------------------------- |
-| `app/`, `lib/`, `src/`        | Current game interface, audio engines, animation, and browser entry                    |
-| `archive/v25/`                | Historical MIDI-first edition with its own tests and entry                             |
-| `scripts/`                    | Reproducible demo audio generation and production build checks                         |
-| `tests/`                      | Game rules, audio switching, asset mapping, and simulated MIDI regression tests        |
-| `integrations/touchdesigner/` | Optional Script CHOP reference example, separate from the team's TouchDesigner project |
+| Path | Purpose |
+| --- | --- |
+| `app/`, `lib/`, `src/` | Current game interface, audio engines, animation, and browser entry |
+| `archive/v25/` | Historical MIDI-first edition with its own tests and entry |
+| `scripts/` | Reproducible demo audio generation and production build checks |
+| `tests/` | Game rules, audio switching, asset mapping, and simulated MIDI regression tests |
+| [`integrations/touchdesigner/`](integrations/touchdesigner/README.md) | Optional motion-detection reference script; not used by the browser app |
 
-## Source and media
+## License
 
-This package contains a standalone port of the current edition and the v25 snapshot. It does not contain a live account export, production audio, the Ableton project, credentials, or deployment identities.
-
-The project-wide source license is pending the author's choice. See [audio credits and scope](docs/AUDIO.md) for the separately licensed historical effects.
+No repository-wide software license has been specified. The two recordings bundled with v25 have separate [CC0 credits](docs/AUDIO.md#v25-archive).

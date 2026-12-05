@@ -2,7 +2,7 @@
 
 ## Current edition
 
-Run `pnpm audio:demo` to generate a small, deterministic set of test WAVs locally. `pnpm dev` and `pnpm build` do this automatically. No audio is downloaded. Existing files are never overwritten. The demo generator was written with Codex; its output is not the applicant's portfolio music. The production music and sound effects are not included in the source package. See [project provenance](PROVENANCE.md) for the distinction.
+Run `pnpm audio:demo` to generate test WAVs locally. `pnpm dev` and `pnpm build` do this automatically. The generator does not download audio or overwrite existing files. These tracks and effects are demos; the live project's Ableton exports and sound effects are not included.
 
 | Local file | Trigger | Behavior |
 | --- | --- | --- |
@@ -23,4 +23,4 @@ For a local performance, replace the matching files with WAV exports you are aut
 - [Running Gear](https://freesound.org/people/Vurca/sounds/315753/), by Vurca.
 - [SFX-motor-loop-001.wav](https://freesound.org/people/henrikcederblad/sounds/456324/), by henrikcederblad.
 
-Both are available under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). See the original [source notes](../public/archive/v25/audio/SOURCES.md) for filenames and processing. Their terms are separate from the eventual project source license.
+Both are available under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). See the [source notes](../public/archive/v25/audio/SOURCES.md) for filenames and processing. The recordings' terms do not cover the rest of the repository.
