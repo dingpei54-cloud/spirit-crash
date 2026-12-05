@@ -6,7 +6,7 @@ An interactive music artwork that uses a three-reel game to select musical mater
 
 ## Reviewer notes
 
-The applicant directed the work and developed the Ableton Live music project. OpenAI Codex generated and revised substantial portions of the software under the applicant's direction; this is not a sample of unaided programming. The repository generates demonstration tracks so its behavior can be reproduced without the applicant's production audio or Ableton project. See the [provenance record](docs/PROVENANCE.md) for the division of work, credits, and verification limits.
+The applicant directed the work and developed the Ableton Live music project. The applicant and project team built a separate TouchDesigner motion-detection setup, which is not included here. OpenAI Codex generated and revised substantial portions of the web application under the applicant's direction. The repository generates demonstration tracks so its behavior can be reproduced without the applicant's production audio or Ableton project. See the [provenance record](docs/PROVENANCE.md) for the division of work, credits, and verification limits.
 
 ## Run locally
 
@@ -33,13 +33,13 @@ pnpm preview
 
 ## Project layout
 
-| Path | Purpose |
-| --- | --- |
-| `app/`, `lib/`, `src/` | Current game interface, audio engines, animation, and browser entry |
-| `archive/v25/` | Historical MIDI-first edition with its own tests and entry |
-| `scripts/` | Reproducible demo audio generation and production build checks |
-| `tests/` | Game rules, audio switching, asset mapping, and simulated MIDI regression tests |
-| `integrations/touchdesigner/` | Optional Script CHOP for sudden upper-body movement detection |
+| Path                          | Purpose                                                                                |
+| ----------------------------- | -------------------------------------------------------------------------------------- |
+| `app/`, `lib/`, `src/`        | Current game interface, audio engines, animation, and browser entry                    |
+| `archive/v25/`                | Historical MIDI-first edition with its own tests and entry                             |
+| `scripts/`                    | Reproducible demo audio generation and production build checks                         |
+| `tests/`                      | Game rules, audio switching, asset mapping, and simulated MIDI regression tests        |
+| `integrations/touchdesigner/` | Optional Script CHOP reference example, separate from the team's TouchDesigner project |
 
 ## Source and media
 
